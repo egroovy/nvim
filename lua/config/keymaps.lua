@@ -18,3 +18,7 @@ vim.keymap.set("n", "<leader>sk", builtin.keymaps, { desc = "[S]earch [K]eymaps"
 vim.keymap.set("n", "<leader>vf", "<cmd>lua vim.diagnostic.config({virtual_lines = false})<CR>", { desc = "Toggle virtual lines off"})
 vim.keymap.set("n", "<leader>vt", "<cmd>lua vim.diagnostic.config({virtual_lines = true})<CR>", { desc = "Toggle virtual lines on"})
 
+
+-- Neo-tree keybinds
+vim.keymap.set("n", "<leader>n", "<cmd>Neotree toggle<CR>")
+
