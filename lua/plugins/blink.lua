@@ -31,13 +31,19 @@ return {
             nerd_font_variant = "mono"
         },
 
+        
         completion = {
-            documentation = { auto_show = true },
+            documentation = { auto_show = true , auto_show_delay_ms = 1000 },
+        },
+
+        signature = {
+            enabled = true,
+            window = { border = "rounded" }
         },
 
         sources = {
             -- add lazydev to your completion providers
-            default = { "lazydev", "lsp", "path", "snippets", "buffer" },
+            default = { "lazydev", "lsp", "path", "snippets" },  -- "buffer" autocompletes from currently open neovim buffer
             providers = {
                 lazydev = {
                     name = "LazyDev",
